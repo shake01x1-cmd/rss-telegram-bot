@@ -1,14 +1,11 @@
 {
   "version": 1,
   "seen": {
-    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-18T14:37:41.282895Z",
+    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-18T19:26:59.461770Z",
     "hf|space|rdata92/LTX-2.3-10Eros": "2026-12-11T15:36:13.551186Z",
     "hf|space|amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer": "2026-12-12T07:58:42.717763Z",
     "hf|model|prism-ml/Ternary-Bonsai-2.5-27B-GGUF": "2026-12-06T17:22:49.539564Z",
     "hf|model|unsloth/Qwen4-35B-A3B-GGUF": "2026-12-05T01:29:23.992667Z",
-    "community/cgpersia|https://cgpersia.com/?p=205792": "2026-12-04T18:37:33.708382Z",
-    "community/cgpersia|https://cgpersia.com/?p=205796": "2026-12-04T18:37:39.507309Z",
-    "news/comfyui|CBMixgFBVV95cUxOdzRvSWZsX29UcE1uSFRLQzJ2S1BSaFBVTEZrakxIRFJ3SHp2QnVkOTVlQWpVZS1IQ1JtdHktSUpycERHd29lTm1yVThsUUxLZldBYnBfUG15Yk14N0tHZmRMMDRHY0pBbjlyNHhtemZPYXRqb0VqdzRIRVFKX1MzZkxTc1NhT2VoYVZURl9YZWhPcEJUZ0VJaXdSSmJ1VzhsUXg2VThNMlRFaWVUUGd3Tl9wWC11dlF2ajJ2eU5MbDhHdnBPQlE": "2026-12-04T18:37:40.672244Z",
     "github/invokeai/releases|tag:github.com,2008:Repository/525592995/v7.0.0-rc1": "2026-12-05T01:29:21.723639Z",
     "news/image-generation|CBMilgFBVV95cUxNSUNKQzJIY09MTDhnTHJfaHJ0U0tqcXdxQ1QzWDQzbWVLbUVsT2ExMmxLZ2ROYVZjVmVBSDhtVTdXOXN6cW1rQmxnQ09hMzNVaVgzZHZaWFpBWEJMY2ZMVVF2a3dJSWFiMUVWUzVneUdZd2V6ZVIzbkhWdkN2VTJ1eDN4VUwzb0h0ajEwbE1OY1JEUThqOFE": "2026-12-05T01:29:27.319944Z",
     "news/image-edit|CBMie0FVX3lxTE40NlFyeVZsZ2JiOGFhUnBMUWFpd0NTNXFwRDlkNzV2TkNzRDRJVnpnNzd5Y2FKNWVnZjJVVzZoTVpjS2E1TTJSZkFMQTRrU2RKY0pNeXJ1XzRKM2p1M184dDBXbWtTRTZROERKaWhUM0ptbG9SX1M1ekF1bw": "2026-12-05T01:29:28.427547Z",
@@ -20,7 +17,7 @@
     "news-kr/image|CBMiqAFBVV95cUxNdzZKYk1seWkyQm5WQmhZTS0wSGh3eHZwNlV6U25WSTZrdUE0RGN4aWJWOTZtZmRvMHVfS182cEhUVWgzbmVjeDVwZEFyV3U4YkVyQTdZdkdPM2x1MzdJSFU5NU1DRWh6ODhMZ0tMdFRDNEt4TFlQT2o3cjgtMmRkY1F3OXZUTGFrZVdEZjFtRjYtMDh1NTFLa0ZEc3I0eXZhQVZiWVMwN1U": "2026-12-05T09:40:13.695341Z",
     "community/cgpersia|https://cgpersia.com/?p=205799": "2026-12-05T18:34:51.796689Z",
     "news-kr/lowvram|CBMiS0FVX3lxTE5vYWgtQUh1WmtQZTljek9jNVNlSzNVb0Z1eVBNNGVveEJ2S0hGeHRGb3lscDlSck5oajVTRGhGMFZGRGJmWXV5bUVjSQ": "2026-12-05T18:34:52.922414Z",
-    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-18T14:37:37.625092Z",
+    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-18T19:26:57.276664Z",
     "github/pinokio/releases|tag:github.com,2008:Repository/664226598/v8.4.0": "2026-12-06T00:43:33.586974Z",
     "news/upscale|CBMikAFBVV95cUxQS0drbkpVVXRTS0ZuVGVoaWs0YkNEa19SREF3U09KNmNCcGU3SE5XdTA3SlBPRTVTRTRYQ2Y3dzBMS2taZHNJcXBZaWVDWVdHZmI3RHRsVkM2dW1LcUxQSFJiWXhpU093d01VRlZpYjVVOTdUMFhTVnAyaVdWNzMxUmZXelE1eVVpbm5WdVlRcU0": "2026-12-06T00:43:34.681466Z",
     "community/cgpersia|https://cgpersia.com/?p=205802": "2026-12-06T17:22:53.064761Z",
@@ -136,6 +133,10 @@
     "community/cgpersia|https://cgpersia.com/?p=205977": "2026-12-18T14:37:36.404231Z",
     "news/comfyui|CBMikwFBVV95cUxOMHhrbkgxeUZBN1BpQXFHWXFVbkNYMFd0UHdXNEFjZUNYZ2x6RUlDUjBSVy1heXdmU0tMVHh3cFVGMTI4eGZwemNUOEZ2OEQ2b1pYWDVCaFdoUzA2Snd6ZjJpdnV4ZGpMaG9oX2dCY21fT1JISG83N2hmbElDelVIVkFzYlNOeWlURDlkZndZNTZlWUU": "2026-12-18T14:37:43.910341Z",
     "news-kr/video|CBMiZ0FVX3lxTE9tRUdGckZydDU5YklUQzU1NG9XYjdmNTRZZDhScWxTSUJhUk1XQnZHZHNlcDJjaWloeUpiUjFndHRVdU0ycUVKS25nWXljejZsRnBCV2kxeEUtajBJTHJHSWdoMWtUS2s": "2026-12-18T14:37:45.121228Z",
-    "hf/blog|https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T14:37:46.336046Z"
+    "hf/blog|https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T14:37:46.336046Z",
+    "hf|model|LoyalAI/loyal-6gb": "2026-12-18T19:26:56.043888Z",
+    "community/cgpersia|https://cgpersia.com/?p=205980": "2026-12-18T19:27:00.546062Z",
+    "github/comfyui/releases|tag:github.com,2008:Repository/589831718/v0.49.3": "2026-12-18T19:27:01.725445Z",
+    "news/text-to-video|CBMiggFBVV95cUxPVVBtSTBtTVBuNHJHdGpnM0hKSnQ0UzdfWEl4Qm1DR0NLRjZfTUhwVkI1cmYtUEY0T2w0a292R1RvQi1mZXQ0Yld4WmF3S2pPVmJ2U0J5NGVNeEsweF9rY09WdXlQUjNqRXU1WGxxNTA5S1EtcGZ2VFRqNml1NTAwa25R": "2026-12-18T19:27:02.835121Z"
   }
 }
