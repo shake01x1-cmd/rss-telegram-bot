@@ -1,11 +1,11 @@
 {
   "version": 1,
   "seen": {
-    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-20T03:16:25.942854Z",
+    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-20T09:38:24.518610Z",
     "hf|space|rdata92/LTX-2.3-10Eros": "2026-12-11T15:36:13.551186Z",
     "hf|space|amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer": "2026-12-12T07:58:42.717763Z",
     "hf|model|prism-ml/Ternary-Bonsai-2.5-27B-GGUF": "2026-12-06T17:22:49.539564Z",
-    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-20T03:16:23.715905Z",
+    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-20T09:38:22.201693Z",
     "community/cgpersia|https://cgpersia.com/?p=205802": "2026-12-06T17:22:53.064761Z",
     "news/text-to-video|CBMimwFBVV95cUxNTEd3d2pPbURlWUM4XzVvU29UV2EtZTlPRUJVR09xOWFCSnVFVzBmNlZGSy0ybVdDTk54d0FtRGNiRUtJNHoyLUJkTm5ySkpGbGRIUjlhaTNBdzFLQ09wUnh1Mmh1eFo4cXlzU1JMWUU1dExEQy1EbTRubnlTbDZMUlE4WVBKWUNhbUJFS1lPQUJINXF4NUs1R29ZYw": "2026-12-06T17:22:54.524371Z",
     "news-kr/image|CBMiakFVX3lxTE1BVDFCU3l4bm13TFBJQ0xIcFdHS2Z5cFVTZVZvd3ZqckxiNlNVTzJHb1Z2cFZtcTMtOHNIMVdWZjMzb1lGbDNEejE2aVNGQTY1RE1yU2hvcW5CM0E2bU9HRkRfLWY1WUdmc0E": "2026-12-06T17:22:55.676685Z",
@@ -120,7 +120,7 @@
     "news/comfyui|CBMikwFBVV95cUxOMHhrbkgxeUZBN1BpQXFHWXFVbkNYMFd0UHdXNEFjZUNYZ2x6RUlDUjBSVy1heXdmU0tMVHh3cFVGMTI4eGZwemNUOEZ2OEQ2b1pYWDVCaFdoUzA2Snd6ZjJpdnV4ZGpMaG9oX2dCY21fT1JISG83N2hmbElDelVIVkFzYlNOeWlURDlkZndZNTZlWUU": "2026-12-18T14:37:43.910341Z",
     "news-kr/video|CBMiZ0FVX3lxTE9tRUdGckZydDU5YklUQzU1NG9XYjdmNTRZZDhScWxTSUJhUk1XQnZHZHNlcDJjaWloeUpiUjFndHRVdU0ycUVKS25nWXljejZsRnBCV2kxeEUtajBJTHJHSWdoMWtUS2s": "2026-12-18T14:37:45.121228Z",
     "hf/blog|https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T14:37:46.336046Z",
-    "hf|model|LoyalAI/loyal-6gb": "2026-12-20T03:16:22.594448Z",
+    "hf|model|LoyalAI/loyal-6gb": "2026-12-20T09:38:21.061922Z",
     "community/cgpersia|https://cgpersia.com/?p=205980": "2026-12-18T19:27:00.546062Z",
     "github/comfyui/releases|tag:github.com,2008:Repository/589831718/v0.49.3": "2026-12-18T19:27:01.725445Z",
     "news/text-to-video|CBMiggFBVV95cUxPVVBtSTBtTVBuNHJHdGpnM0hKSnQ0UzdfWEl4Qm1DR0NLRjZfTUhwVkI1cmYtUEY0T2w0a292R1RvQi1mZXQ0Yld4WmF3S2pPVmJ2U0J5NGVNeEsweF9rY09WdXlQUjNqRXU1WGxxNTA5S1EtcGZ2VFRqNml1NTAwa25R": "2026-12-18T19:27:02.835121Z",
