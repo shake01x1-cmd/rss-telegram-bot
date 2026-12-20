@@ -1,11 +1,11 @@
 {
   "version": 1,
   "seen": {
-    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-20T09:38:24.518610Z",
+    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-20T15:30:21.861601Z",
     "hf|space|rdata92/LTX-2.3-10Eros": "2026-12-11T15:36:13.551186Z",
     "hf|space|amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer": "2026-12-12T07:58:42.717763Z",
     "hf|model|prism-ml/Ternary-Bonsai-2.5-27B-GGUF": "2026-12-06T17:22:49.539564Z",
-    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-20T09:38:22.201693Z",
+    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-20T15:30:19.624868Z",
     "community/cgpersia|https://cgpersia.com/?p=205802": "2026-12-06T17:22:53.064761Z",
     "news/text-to-video|CBMimwFBVV95cUxNTEd3d2pPbURlWUM4XzVvU29UV2EtZTlPRUJVR09xOWFCSnVFVzBmNlZGSy0ybVdDTk54d0FtRGNiRUtJNHoyLUJkTm5ySkpGbGRIUjlhaTNBdzFLQ09wUnh1Mmh1eFo4cXlzU1JMWUU1dExEQy1EbTRubnlTbDZMUlE4WVBKWUNhbUJFS1lPQUJINXF4NUs1R29ZYw": "2026-12-06T17:22:54.524371Z",
     "news-kr/image|CBMiakFVX3lxTE1BVDFCU3l4bm13TFBJQ0xIcFdHS2Z5cFVTZVZvd3ZqckxiNlNVTzJHb1Z2cFZtcTMtOHNIMVdWZjMzb1lGbDNEejE2aVNGQTY1RE1yU2hvcW5CM0E2bU9HRkRfLWY1WUdmc0E": "2026-12-06T17:22:55.676685Z",
@@ -137,6 +137,7 @@
     "news-kr/lowvram|CBMiS0FVX3lxTE5vYWgtQUh1WmtQZTljek9jNVNlSzNVb0Z1eVBNNGVveEJ2S0hGeHRGb3lscDlSck5oajVTRGhGMFZGRGJmWXV5bUVjSQ": "2026-12-19T20:48:02.635269Z",
     "news-kr/video|CBMiS0FVX3lxTE4ybk5uVHh4RERYUlBKaF93dWFFTWtXZVRkTGd3Qk1rOFRMRFJrS1JnSTRJZVdFWktEeG94RnlBcGQ5akdsV2xYTkJhbw": "2026-12-20T03:16:21.477187Z",
     "community/cgpersia|https://cgpersia.com/?p=205996": "2026-12-20T03:16:27.073812Z",
-    "github/pinokio/releases|tag:github.com,2008:Repository/664226598/v8.4.0": "2026-12-20T03:16:28.211616Z"
+    "github/pinokio/releases|tag:github.com,2008:Repository/664226598/v8.4.0": "2026-12-20T03:16:28.211616Z",
+    "community/cgpersia|https://cgpersia.com/?p=205999": "2026-12-20T15:30:22.973875Z"
   }
 }
