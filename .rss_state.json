@@ -1,18 +1,12 @@
 {
   "version": 1,
   "seen": {
-    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-22T00:55:24.946129Z",
+    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-22T07:14:57.721865Z",
     "hf|space|rdata92/LTX-2.3-10Eros": "2026-12-11T15:36:13.551186Z",
     "hf|space|amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer": "2026-12-12T07:58:42.717763Z",
-    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-22T00:55:22.679531Z",
+    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-22T07:14:55.391223Z",
     "hf|model|ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": "2026-12-19T20:47:59.197026Z",
     "hf|space|Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing": "2026-12-09T03:59:03.989463Z",
-    "news-kr/video|CBMiakFVX3lxTE1sM09tQlNCeXEyM0lyRlFuUHh5blNsQ0N1aElnYXF0SF9sb3lyT25Cd29oTTRld1dJRXhNYU50LTYzc1d0eGZTN3AyWlFwcng4WVMtR1FqQzhXNkhfZ3MwNnhWVFY4a1JsdFE": "2026-12-08T06:10:57.418171Z",
-    "community/cgpersia|https://cgpersia.com/?p=205821": "2026-12-08T06:10:58.566100Z",
-    "news/comfyui|CBMipgFBVV95cUxOWmdURnh0NlVyWUdRWDdwWDNhbGNDa0ZoS21fSjRZbkFmWl9mV1phX2JRZkpBRWlXV0tMbUtmMlFTaVczMXpaajRBMENyWG1BSjBPNmRmcmY4LUhhSVlMRUpMN1I3cmUzWGtibTlPSFZ0S0JvaXlralJFYU8yaGlNUXEtNzJGbTZ3WkFWX3Jkd3NnUXQwblpNVFBTSlpQSnN2NVptYTFB": "2026-12-08T06:10:59.711727Z",
-    "github/comfyui/releases|tag:github.com,2008:Repository/589831718/v0.47.4": "2026-12-08T06:11:05.272668Z",
-    "news-kr/image|CBMiQ0FVX3lxTE1MRWRSc1dvN3p6dDFnSUJNTExsQ1NnNGFKZE1EMEFVYW9MWDNwRXBqQm43Y2JMMS1jVWpleFB1VV84OEU": "2026-12-08T06:11:06.461031Z",
-    "news-kr/video|CBMiS0FVX3lxTE1CVnptQlNRMzE1XzZFUkV1UEh3aFhMS2Q5YWZpRWxvV0RBSVh0bmhMczlQbEd3Y1dXTWZmWVp6c3ZuOFFGQnMzMG9rUQ": "2026-12-08T06:11:07.585820Z",
     "github/pinokio/releases|tag:github.com,2008:Repository/664226598/v8.4.1": "2026-12-08T18:54:43.520441Z",
     "github/stabilitymatrix/releases|tag:github.com,2008:Repository/652941996/v2.17.0": "2026-12-08T18:54:44.650953Z",
     "github/swarmui/releases|tag:github.com,2008:Repository/818118661/0.9.7-Beta": "2026-12-08T18:54:46.116502Z",
@@ -109,7 +103,7 @@
     "news/comfyui|CBMikwFBVV95cUxOMHhrbkgxeUZBN1BpQXFHWXFVbkNYMFd0UHdXNEFjZUNYZ2x6RUlDUjBSVy1heXdmU0tMVHh3cFVGMTI4eGZwemNUOEZ2OEQ2b1pYWDVCaFdoUzA2Snd6ZjJpdnV4ZGpMaG9oX2dCY21fT1JISG83N2hmbElDelVIVkFzYlNOeWlURDlkZndZNTZlWUU": "2026-12-18T14:37:43.910341Z",
     "news-kr/video|CBMiZ0FVX3lxTE9tRUdGckZydDU5YklUQzU1NG9XYjdmNTRZZDhScWxTSUJhUk1XQnZHZHNlcDJjaWloeUpiUjFndHRVdU0ycUVKS25nWXljejZsRnBCV2kxeEUtajBJTHJHSWdoMWtUS2s": "2026-12-18T14:37:45.121228Z",
     "hf/blog|https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T14:37:46.336046Z",
-    "hf|model|LoyalAI/loyal-6gb": "2026-12-22T00:55:20.415296Z",
+    "hf|model|LoyalAI/loyal-6gb": "2026-12-22T07:14:54.195448Z",
     "community/cgpersia|https://cgpersia.com/?p=205980": "2026-12-18T19:27:00.546062Z",
     "github/comfyui/releases|tag:github.com,2008:Repository/589831718/v0.49.3": "2026-12-18T19:27:01.725445Z",
     "news/text-to-video|CBMiggFBVV95cUxPVVBtSTBtTVBuNHJHdGpnM0hKSnQ0UzdfWEl4Qm1DR0NLRjZfTUhwVkI1cmYtUEY0T2w0a292R1RvQi1mZXQ0Yld4WmF3S2pPVmJ2U0J5NGVNeEsweF9rY09WdXlQUjNqRXU1WGxxNTA5S1EtcGZ2VFRqNml1NTAwa25R": "2026-12-18T19:27:02.835121Z",
@@ -141,6 +135,8 @@
     "community/cgpersia|https://cgpersia.com/?p=206017": "2026-12-22T00:55:26.071160Z",
     "news/comfyui|CBMivgFBVV95cUxPdDRqOHhhYzQ2OUUzVkpfcDNfSEk0ZFhab0dWWmZrUW5BMExtNmZKazhYaUwtaVlDdk40NUJVX3d0a0tCRDRqSmUxVVFqc0V3Q1lDS2hqbm02RVJnTndiQm1razI5SVdmOTJlOVZ1cnlMaFFaMnVsbVMwYUVEdUNYekJ5bnVVWU5IRzlJR3ZxZmYxNHBGdFZONXcwTXZWQVFsbzZwS1JqYnpBa2FCNk9UOEJacUxYbWVLZi01UnB3": "2026-12-22T00:55:27.216795Z",
     "news/upscale|CBMimgFBVV95cUxQRko3R1lVcm9jc2VtMVZfWFhUOXdwbWRUX291WC1xdTExVkJQZzR4YkRNeFFVMVhYaEE2TmFJV3dCcUlNdXJFbUEzZ3RENU00OXhqc25ObHJXV084eEJFdFVpc1Y3NE10Yk9DV2tWS3dnOGJLdy1sd1JOY04yZkdwVnNMdEhIZ1VUWldlcl9BWnRZN1RfbmM4WC1n": "2026-12-22T00:55:28.360861Z",
-    "hf/blog|https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-22T00:55:29.493008Z"
+    "hf/blog|https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-22T00:55:29.493008Z",
+    "news-kr/image|CBMiaEFVX3lxTE5lMHM2ZVlGTFZDWGJsNWJBeHVqeDgwUm0tTzc1c1FDb0NCSWhZNXNLakFCU1Q1T2VQQU5sMGgwQktURW1PcHpmYmFXcXhkb0tDdGZjUTFaTmVHb1VNMTdoR2xSWUx4NjZq": "2026-12-22T07:14:58.907407Z",
+    "news-kr/video|CBMiVkFVX3lxTE15bGFvcHBnR3BRNXNuc2x1YVA1UTJtT3FKVFQwd0RVTy1jSFpTQVBOMV9oSmVKbDQ2SDk0NVJCTlBkbVFrcTcwTDVTaHlrR2ZwYjQ4UDl3": "2026-12-22T07:15:00.078653Z"
   }
 }
