@@ -1,16 +1,12 @@
 {
   "version": 1,
   "seen": {
-    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-21T18:03:57.769668Z",
+    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-22T00:55:24.946129Z",
     "hf|space|rdata92/LTX-2.3-10Eros": "2026-12-11T15:36:13.551186Z",
     "hf|space|amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer": "2026-12-12T07:58:42.717763Z",
-    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-21T18:03:55.425282Z",
+    "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-22T00:55:22.679531Z",
     "hf|model|ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": "2026-12-19T20:47:59.197026Z",
     "hf|space|Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing": "2026-12-09T03:59:03.989463Z",
-    "community/cgpersia|https://cgpersia.com/?p=205818": "2026-12-07T18:11:22.307973Z",
-    "community/cgpersia|https://cgpersia.com/?p=205815": "2026-12-07T18:11:23.492312Z",
-    "news/text-to-video|CBMi-wFBVV95cUxNaGxKUUxYeUc1R1hpWlNhTG9ZNE1VeHBkQW5tX3ZPTU5nMHI5LWVsVDlNYTZuY0JudVZ5LURXeGFld0ZOTEl6Q2toc2pQZGJXa0NrdzFqbnBNeGFKRExOdThxU0p6LWVKSGhJMEhLRWJNWnZyN1dULVZPdURJQWF0Q3FQcjRvUmJteEJoVlRQdkMzdzVBM2VKSFpKQzhZYnFMNGtqZmhDazBWTm4tNXJQQjV0Q1ZHSlNVYUF2MGxicmdZQld4bHFNV3VhUnNPSTN3d2ptUkpmbGp0TGtzTVBpN2NMNzFaQnR4RjZUY3RGX0tJaU5hV3NqZ2Mwbw": "2026-12-07T18:11:24.703015Z",
-    "news/upscale|CBMiigFBVV95cUxQMkxmRE1sMWZfc2hFbEhJbmNJSmp6NmtYa2RVX3BHb1RJZUxyUTN1anlsdU9EYXIta1d5UC1peU03UnJVd2xGXzRqWU1rLTJvNWxJc0pnM2FXRmlvdDVmdlFoMTJQNTg2N0lSeTIxUGpuZEtCYnpTSENjUDY3Z2xEeUxzcWVtN3JDZEE": "2026-12-07T18:11:26.182660Z",
     "news-kr/video|CBMiakFVX3lxTE1sM09tQlNCeXEyM0lyRlFuUHh5blNsQ0N1aElnYXF0SF9sb3lyT25Cd29oTTRld1dJRXhNYU50LTYzc1d0eGZTN3AyWlFwcng4WVMtR1FqQzhXNkhfZ3MwNnhWVFY4a1JsdFE": "2026-12-08T06:10:57.418171Z",
     "community/cgpersia|https://cgpersia.com/?p=205821": "2026-12-08T06:10:58.566100Z",
     "news/comfyui|CBMipgFBVV95cUxOWmdURnh0NlVyWUdRWDdwWDNhbGNDa0ZoS21fSjRZbkFmWl9mV1phX2JRZkpBRWlXV0tMbUtmMlFTaVczMXpaajRBMENyWG1BSjBPNmRmcmY4LUhhSVlMRUpMN1I3cmUzWGtibTlPSFZ0S0JvaXlralJFYU8yaGlNUXEtNzJGbTZ3WkFWX3Jkd3NnUXQwblpNVFBTSlpQSnN2NVptYTFB": "2026-12-08T06:10:59.711727Z",
@@ -113,7 +109,7 @@
     "news/comfyui|CBMikwFBVV95cUxOMHhrbkgxeUZBN1BpQXFHWXFVbkNYMFd0UHdXNEFjZUNYZ2x6RUlDUjBSVy1heXdmU0tMVHh3cFVGMTI4eGZwemNUOEZ2OEQ2b1pYWDVCaFdoUzA2Snd6ZjJpdnV4ZGpMaG9oX2dCY21fT1JISG83N2hmbElDelVIVkFzYlNOeWlURDlkZndZNTZlWUU": "2026-12-18T14:37:43.910341Z",
     "news-kr/video|CBMiZ0FVX3lxTE9tRUdGckZydDU5YklUQzU1NG9XYjdmNTRZZDhScWxTSUJhUk1XQnZHZHNlcDJjaWloeUpiUjFndHRVdU0ycUVKS25nWXljejZsRnBCV2kxeEUtajBJTHJHSWdoMWtUS2s": "2026-12-18T14:37:45.121228Z",
     "hf/blog|https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T14:37:46.336046Z",
-    "hf|model|LoyalAI/loyal-6gb": "2026-12-21T18:03:53.042916Z",
+    "hf|model|LoyalAI/loyal-6gb": "2026-12-22T00:55:20.415296Z",
     "community/cgpersia|https://cgpersia.com/?p=205980": "2026-12-18T19:27:00.546062Z",
     "github/comfyui/releases|tag:github.com,2008:Repository/589831718/v0.49.3": "2026-12-18T19:27:01.725445Z",
     "news/text-to-video|CBMiggFBVV95cUxPVVBtSTBtTVBuNHJHdGpnM0hKSnQ0UzdfWEl4Qm1DR0NLRjZfTUhwVkI1cmYtUEY0T2w0a292R1RvQi1mZXQ0Yld4WmF3S2pPVmJ2U0J5NGVNeEsweF9rY09WdXlQUjNqRXU1WGxxNTA5S1EtcGZ2VFRqNml1NTAwa25R": "2026-12-18T19:27:02.835121Z",
@@ -140,6 +136,11 @@
     "news-kr/image|CBMib0FVX3lxTE9mMzN3eVNjMHpkcDd5NHVZZmZ1SkpxY1IyNjEtU25mTDc4WlVmLWhkYWhHYWh6dkRLUkVJZDVjYVFjV3JTV2NLblg3ZmFmYmR4QlBrejdYTFdvNk5zXzlVMzhmOVUtMmxwZk56YWxDcw": "2026-12-21T01:57:00.663439Z",
     "news-kr/image|CBMibEFVX3lxTFBnUUthd3VuckJ4YmhXcV9VTUk1X0hER2dWcHJ0Nk9FamhsbVFsd2hNUUk0cExQZWI3dXBRSUhuMDJMbXJJR1FDTGlNZFNtYjJZRjcxYXJzVDE1VFRFMTNwUFJvTFdWZUZ3bW1FYw": "2026-12-21T08:24:05.497514Z",
     "community/cgpersia|https://cgpersia.com/?p=206008": "2026-12-21T18:03:54.222396Z",
-    "community/cgpersia|https://cgpersia.com/?p=206011": "2026-12-21T18:03:58.941958Z"
+    "community/cgpersia|https://cgpersia.com/?p=206011": "2026-12-21T18:03:58.941958Z",
+    "community/cgpersia|https://cgpersia.com/?p=206014": "2026-12-22T00:55:21.554403Z",
+    "community/cgpersia|https://cgpersia.com/?p=206017": "2026-12-22T00:55:26.071160Z",
+    "news/comfyui|CBMivgFBVV95cUxPdDRqOHhhYzQ2OUUzVkpfcDNfSEk0ZFhab0dWWmZrUW5BMExtNmZKazhYaUwtaVlDdk40NUJVX3d0a0tCRDRqSmUxVVFqc0V3Q1lDS2hqbm02RVJnTndiQm1razI5SVdmOTJlOVZ1cnlMaFFaMnVsbVMwYUVEdUNYekJ5bnVVWU5IRzlJR3ZxZmYxNHBGdFZONXcwTXZWQVFsbzZwS1JqYnpBa2FCNk9UOEJacUxYbWVLZi01UnB3": "2026-12-22T00:55:27.216795Z",
+    "news/upscale|CBMimgFBVV95cUxQRko3R1lVcm9jc2VtMVZfWFhUOXdwbWRUX291WC1xdTExVkJQZzR4YkRNeFFVMVhYaEE2TmFJV3dCcUlNdXJFbUEzZ3RENU00OXhqc25ObHJXV084eEJFdFVpc1Y3NE10Yk9DV2tWS3dnOGJLdy1sd1JOY04yZkdwVnNMdEhIZ1VUWldlcl9BWnRZN1RfbmM4WC1n": "2026-12-22T00:55:28.360861Z",
+    "hf/blog|https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-22T00:55:29.493008Z"
   }
 }
