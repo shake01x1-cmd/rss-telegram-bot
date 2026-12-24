@@ -1,7 +1,7 @@
 {
   "version": 1,
   "seen": {
-    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-23T20:23:10.952321Z",
+    "hf|space|hugging-apps/bfs-best-face-swap": "2026-12-24T00:36:31.953341Z",
     "hf|space|rdata92/LTX-2.3-10Eros": "2026-12-11T15:36:13.551186Z",
     "hf|space|amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer": "2026-12-12T07:58:42.717763Z",
     "hf|model|AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-22T15:12:02.128440Z",
@@ -125,7 +125,7 @@
     "github/swarmui/releases|tag:github.com,2008:Repository/818118661/0.9.7-Beta": "2026-12-22T20:56:40.504359Z",
     "github/swarmui/releases|tag:github.com,2008:Repository/818118661/0.9.8-Beta": "2026-12-22T20:56:41.674612Z",
     "news/low-vram|CBMimAFBVV95cUxQT3lBT1NFb29oRlJid3BoeDNLMk16VVZBMHdMeUtjZ0w4VHNIWmRoR3BmSUFLV043ZFdkMTBnSWhhMDRzSEFuWlY2OU1YbzczVWFkNnNmeDJSYUt2TDJjYzh2dFRFVXVwTkpBV3prNERPTWxDVnZTb3ZPQnFpd1dnM254UTM2TkdnZ0g1dWZnM0syTWE1dHpwdg": "2026-12-22T20:56:43.985116Z",
-    "hf|model|AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": "2026-12-23T20:23:07.444184Z",
+    "hf|model|AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": "2026-12-24T00:36:28.597653Z",
     "news/upscale|CBMinAFBVV95cUxQaFRpalFWYXhfODRGLTc0Um1scDVXa3hYM2RMQlVNNDZiTlFOOF8tWTJqRUtKRXRySG1WYUh1ME1uMU1aOUcwQVFFVldpejhmRDBMOG1NcnR4SEY0OVFieEgyRDVGU3luLUgzS08tQW95bXIteU1XQWlBcWxISzdfc3lHUW1ZVDFELThuNldiZXV3dm9vbW5Ec0FoX2g": "2026-12-22T20:56:48.634383Z",
     "news/image-edit|CBMicEFVX3lxTE9OLVJ1Z095YkVyUVkxLVI0cEZXZzZGXzdlV3JueThVZGt4dVdmc3NLelBjOTNRbTJwLWlTUlVvYWJhRTBMaGJRcER6Tm1HdGc5eFlpdHczYWI2QWJjdmRoWTlfczd4ZENyaU9DZ19nVnA": "2026-12-22T20:56:49.792798Z",
     "news-kr/image|CBMiW0FVX3lxTE1CbjJRQ25QRW8yX0p4b2dxS1VtU08zNjhrdGRkN0diLWpvWWdzSm1xTE9vSFNidHp1MjRRXzUtYlJNR0hYR25RNHQwUklmdVBYNTV6YmRxdjg3NG_SAWBBVV95cUxPOUNkVHFIYXlWdTdyeEpYa0o5UnU2SVRUSHB3Y01nWDUtd1VDTG9HRWczSmttYWJ1X1dhWjBMQi1EQjBaX0ppOVk5UXN4Z2FQV3pZbllHQzA1bFZPM0ZQRG4": "2026-12-23T07:00:41.932234Z",
@@ -138,7 +138,7 @@
     "community/cgpersia|https://cgpersia.com/?p=206025": "2026-12-23T14:45:23.801654Z",
     "news-kr/upscale|CBMiY0FVX3lxTFBqRWtZVnl3Z1hvRWFJQnNmUVBZbnhsdTJxalBCbFlfUGxHTGttMG9JdFVVeUhVeElScDhnYTg5QjJpVkw3aWpSOUw3blo5bWI4MWlCUS1Db1ZuUW1oakRNc1pZaw": "2026-12-23T20:23:05.114344Z",
     "news-kr/image|CBMia0FVX3lxTFBMaGtzMXJwUHM0Vl9jdUJpQmhaeUxmOExfWHFidXBvaEM4SzkwOEV5UzR6VnlHdjY3dGpVcXdaejNaYWZZS2JsV1M2dVRUOUVIMTlVekhTblJ1eW9Ba1l3b0JWaU1WVkUzMWtV": "2026-12-23T20:23:06.275678Z",
-    "hf|model|unsloth/Muse-Glimmer-1.5-30B-GGUF": "2026-12-23T20:23:08.616487Z",
+    "hf|model|unsloth/Muse-Glimmer-1.5-30B-GGUF": "2026-12-24T00:36:29.750818Z",
     "github/comfyui/releases|tag:github.com,2008:Repository/589831718/v0.50.0": "2026-12-23T20:23:12.122520Z",
     "news-kr/comfyui|CBMiS0FVX3lxTE9wWkxMa0Y0WVJFR2lGbjhTZFZBVzV4bUJmcGQ2SWU2azUzWC0xVTVHQ01nWXZBOXBwWmJtaS16LTlFT3dSalBiY2pXNA": "2026-12-23T20:23:13.286318Z"
   }
